@@ -1,0 +1,11 @@
+{
+  "name": "yiyu-photoshop-toolbox",
+  "version": "1.4.0",
+  "private": true,
+  "description": "乙羽工具箱 · Photoshop UXP 面板",
+  "scripts": {
+    "test": "node work/tests.js && node work/panel-test.js",
+    "build": "node work/package-panel.js"
+  },
+  "engines": {"node": ">=18"}
+}

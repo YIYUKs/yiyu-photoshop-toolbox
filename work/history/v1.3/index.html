@@ -1,0 +1,26 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{height:100%;width:100%;margin:0;overflow:hidden}#scroll{height:100%;width:100%;box-sizing:border-box;padding:10px;color:var(--uxp-host-text-color);font-size:12px;overflow:auto}
+.row{display:flex;flex-direction:row;align-items:center;justify-content:space-between}
+#doc{font-weight:bold;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;flex:1}
+#count{margin-left:6px;opacity:.8}
+.line{height:1px;background:rgba(128,128,128,.48);margin:7px 0}
+#folder,#log{white-space:pre-wrap;word-break:break-all;overflow:auto;font-size:11px;line-height:16px}
+#folder{margin:2px 0 8px;max-height:34px;opacity:.85}
+#run{width:100%;margin:0 0 7px}
+#log{opacity:.82;margin-top:6px}
+#status{font-weight:bold;line-height:17px}
+sp-switch{margin:4px 0}
+.note{font-size:11px;opacity:.72;margin-top:10px}
+</style></head><body><div id="scroll">
+<div class="row"><div id="doc">请打开文档</div><div id="count"></div></div>
+<div class="line"></div>
+<div class="row"><span>输出目录</span><sp-button id="pick" size="s" variant="secondary">更改</sp-button></div>
+<div id="folder">默认保存在文档旁</div>
+<sp-button id="run" variant="cta">立即导出</sp-button>
+<div><sp-switch id="watch">编辑后自动更新</sp-switch></div>
+<div><sp-switch id="save">保存文档时导出</sp-switch></div>
+<div class="line"></div>
+<div id="status">等待导出</div>
+<div id="log">命名示例　logo.png, 200% logo@2x.png</div>
+<div class="note">同名文件会被覆盖。请关闭原生图像资源。</div>
+</div><script src="main.js"></script></body></html>
