@@ -3,6 +3,10 @@
 !/.gitignore
 !/.gitattributes
 !/README.md
+!/AGENTS.md
+!/docs/
+/docs/*
+!/docs/MAINTENANCE.md
 !/CHANGELOG.md
 !/package.json
 !/work/
